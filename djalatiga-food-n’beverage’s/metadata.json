@@ -1,0 +1,7 @@
+{
+  "name": "DJALATIGA Food n’Beverage’s",
+  "description": "A modern, responsive website for DJALATIGA Food n’Beverage’s featuring a digital menu, gallery, location info, and online ordering integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
